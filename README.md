@@ -2,7 +2,9 @@
 
 - *Mata Kuliah:* Teknologi Platform
 - *Pertemuan:* 14
-- *Anggota Kelompok:* Nama Anda (NIM xxxx, Kelas A)
+- *nama:* Aprilia Bunga
+- *NIM:*26110013
+- *Kelas:*A
 - *Tanggal:* 21 Desember 2026
 
 ## 🎯 Ringkasan Fitur
